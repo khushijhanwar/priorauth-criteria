@@ -1,0 +1,19 @@
+Northstar Health (fictional payer)
+Policy NH-001: MRI of the Lumbar Spine
+Effective: 01/01/2026
+
+Coverage criteria
+MRI of the lumbar spine is considered medically necessary when ALL of the following are met:
+1. The member is 18 years of age or older.
+2. Low back pain has lasted at least 6 weeks.
+3. The member has tried conservative therapy, such as physical therapy or anti-inflammatory medication, for at least 6 weeks.
+
+MRI is also considered medically necessary without a trial of conservative therapy when ANY of the following are present:
+a. Progressive neurological deficit, such as leg weakness or numbness.
+b. Suspected cancer or infection of the spine.
+c. Loss of bladder or bowel control.
+
+Exclusions
+MRI is not covered when:
+- The member had a lumbar MRI within the past 12 months and symptoms have not changed.
+- The request is for routine screening without symptoms.
