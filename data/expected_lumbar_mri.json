@@ -1,0 +1,28 @@
+{
+  "policy_id": "NH-001",
+  "title": "MRI of the Lumbar Spine",
+  "groups": [
+    {
+      "id": "g1",
+      "logic": "all",
+      "criteria": [
+        {"id": "g1-1", "text": "Member is 18 or older", "kind": "inclusion", "source_quote": "The member is 18 years of age or older.", "page": 1},
+        {"id": "g1-2", "text": "Low back pain for at least 6 weeks", "kind": "inclusion", "source_quote": "Low back pain has lasted at least 6 weeks.", "page": 1},
+        {"id": "g1-3", "text": "Conservative therapy tried for at least 6 weeks", "kind": "inclusion", "source_quote": "The member has tried conservative therapy, such as physical therapy or anti-inflammatory medication, for at least 6 weeks.", "page": 1}
+      ]
+    },
+    {
+      "id": "g2",
+      "logic": "any",
+      "criteria": [
+        {"id": "g2-1", "text": "Progressive neurological deficit", "kind": "inclusion", "source_quote": "Progressive neurological deficit, such as leg weakness or numbness.", "page": 1},
+        {"id": "g2-2", "text": "Suspected cancer or infection of the spine", "kind": "inclusion", "source_quote": "Suspected cancer or infection of the spine.", "page": 1},
+        {"id": "g2-3", "text": "Loss of bladder or bowel control", "kind": "inclusion", "source_quote": "Loss of bladder or bowel control.", "page": 1}
+      ]
+    }
+  ],
+  "exclusions": [
+    {"id": "x1", "text": "Lumbar MRI within the past 12 months with unchanged symptoms", "kind": "exclusion", "source_quote": "The member had a lumbar MRI within the past 12 months and symptoms have not changed.", "page": 1},
+    {"id": "x2", "text": "Routine screening without symptoms", "kind": "exclusion", "source_quote": "The request is for routine screening without symptoms.", "page": 1}
+  ]
+}
